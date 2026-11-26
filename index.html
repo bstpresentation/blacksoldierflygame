@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黑水虻循環大作戰</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🪲 黑水虻循環大作戰</h1>
+      <p class="subtitle">左右移動水虻幼蟲吃掉廚餘，解鎖 SDGs 與循環農業知識點！</p>
+      <div class="status-bar">
+        <div class="stat">分數：<span id="score">0</span> / 50</div>
+        <div class="stat">解鎖知識：<span id="unlocked-count">0</span> / 5</div>
+        <div class="stat">生命：<span id="lives">❤️❤️❤️</span></div>
+        <div class="controls-group">
+          <button id="mute-btn" class="btn btn-icon" title="開啟/關閉音效">🔊</button>
+          <button id="start-btn" class="btn">開始遊戲</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="game-wrapper">
+      <canvas id="gameCanvas" width="600" height="400"></canvas>
+      
+      <div id="overlay" class="overlay">
+        <div class="overlay-content">
+          <h2 id="overlay-title">準備好化身黑水虻了嗎？</h2>
+          <div id="overlay-rules" class="rules">
+            <p>✅ 吃掉 <strong>廚餘</strong> (🍎 🥬 🍌 🍞) <strong>+10 分</strong></p>
+            <p>🌟 稀有獎勵：<strong>黃金果皮</strong> (+20 分) ｜ <strong>生命愛心 💖</strong> (+1 命)</p>
+            <p>❌ 避開 <strong>塑膠/金屬</strong> (🥤 🔋 🥫) <strong>-10 分並扣 1 顆愛心</strong></p>
+          </div>
+          <button id="overlay-btn" class="btn btn-large">開始挑戰</button>
+          <p class="controls-hint">操作方式：電腦使用 ⬅️ ➡️ 方向鍵 或 移動滑鼠 ｜ 手機可直接在畫面滑動</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="knowledge-section">
+      <h2>💡 解鎖的黑水虻小知識點</h2>
+      <div id="cards-grid" class="cards-grid"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
